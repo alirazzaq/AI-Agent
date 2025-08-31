@@ -1,0 +1,14 @@
+{
+  "graphs": {
+    "validator": "graph:build_graph"
+  },
+  "dependencies": [
+    "langgraph",
+    "langchain",
+    "langchain_groq",
+    "langchain_core",
+    "python-dotenv",
+    "requests",
+    "beautifulsoup4"
+  ]
+}
